@@ -1,0 +1,91 @@
+.black_color{
+    color:#272D38;
+}
+.blue_color{
+    background-color: #8eadd5 !important;}
+
+.p_rl{
+    padding-left: 194px;
+    padding-right: 194px;}
+
+.fs_64{font-size: 64px;}
+.fs_48{font-size: 48px;}
+.fs_18{font-size: 18px;}
+
+.fs_18{
+    max-width:480px;
+    font-size: 18px;}
+
+.max_w{
+    max-width:540px;
+}
+.mw_320{
+    max-width: 320px !important;
+}
+
+.m-99{
+    margin-top: 99px;
+    margin-left: 20px;
+
+}
+.mwh_450{
+    max-width: 450px;
+    max-height: 450px;
+}
+.wh_btn{
+    width:160px;
+    
+}
+.m_39{ 
+    margin-top:39px;}
+.m_157{
+    margin-top:157px;}
+.ml{
+    margin-left: 50%;}
+.gab-44{
+    gap: 44px;}
+.gab-115{
+        gap: 30px;
+        background-color: #F6F6F6;
+    }
+.mw_915{
+    max-width: 915px;
+}
+.mw_436{
+    max-width: 436px;
+}
+.m_180{
+    margin-left: 90px;
+}
+.mw_361{
+    max-width: 361px;
+}
+.mw_190{
+    max-width: 190px;
+}
+.mt_136{
+    margin-top: 136px;
+}
+.mw_297{
+    max-width: 297px;
+
+}
+.mw_129{
+    max-width: 129px;
+}
+.mw_345{
+    max-width: 345px;
+}
+.mw_281{
+    max-width: 281px;
+}
+.gab-15{
+    gap: 15px;
+}
+.bg_gray{
+    background-color: #F6F6F6;
+}
+.m_105{
+    padding-top: 105px;
+}
+
